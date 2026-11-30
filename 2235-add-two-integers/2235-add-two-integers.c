@@ -1,4 +1,4 @@
-int sum(int a,int b){
-    printf("enter any 2 numbers:");
-   return a+b;
+int sum (int num1, int num2){
+    printf("enter any number: ");
+    return num1 + num2;
 }
